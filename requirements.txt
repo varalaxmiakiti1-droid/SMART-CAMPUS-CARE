@@ -1,7 +1,9 @@
 streamlit
-groq
+langchain
+langgraph
+langchain-community
+langchain-openai
 python-dotenv
-requests
+faiss-cpu
 pandas
 numpy
-plotly
